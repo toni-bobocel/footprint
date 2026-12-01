@@ -8,6 +8,6 @@
     "check": "biome check . && pnpm --filter @footprint/web typecheck && pnpm --filter @footprint/web test"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8"
+    "@biomejs/biome": "^2.6.9"
   }
 }
